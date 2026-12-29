@@ -49,11 +49,18 @@ Open `ML_Automatic_Lazy_Predict.pynb` in Google Colab or Jupyter Notebook to run
 ## Citation
 If you use this dataset or code in your research, please cite:
 ```bibtex
-@inproceedings{akshaansh_virustextcode,
-  title={Code Text-based Virus and Non-virus Classification and Comparative Analysis of Machine Learning Algorithms},
-  author={Akshaansh, Anchit and Kumar, Vipin and Hrithik, Aaryan Kumar},
-  institution={Mahatma Gandhi Central University}
+@inproceedings{akshaansh2023virus,
+  title     = {Code Text-based Virus and Non-virus Classification and Comparative Analysis of Machine Learning Algorithms},
+  author    = {Akshaansh, Anchit and Kumar, Vipin and Hrithik, Aaryan Kumar},
+  booktitle = {SESMIC 2022 Proceedings},
+  series    = {River Publishers Series in Proceedings},
+  pages     = {123--131},
+  year      = {2023},
+  publisher = {River Publishers},
+  isbn      = {9788770229852},
+  doi       = {10.13052/rp-9788770229852}
 }
+
 ```
 
 ## Disclaimer
