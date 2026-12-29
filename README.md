@@ -35,7 +35,7 @@ Four classifiers tied for the highest performance across every evaluation metric
 
 ## Quick Start (Google Colab)
 ```bash
-git clone https://github.com
+git clone https://github.com/mironjee51300/VIRUSTEXTCODE.git
 cd VIRUSTEXTCODE
 pip install lazypredict scikit-learn pandas numpy
 ```
